@@ -1,13 +1,4 @@
 How to use revanced builder on Android
-reis edited this page 4 days ago · [21 revisions](https://github.com/reisxd/revanced-builder/wiki/How-to-use-revanced-builder-on-Android/_history)
- Pages 3
-Find a page…
-[Home](https://github.com/reisxd/revanced-builder/wiki)
-[How to use revanced builder](https://github.com/reisxd/revanced-builder/wiki/How-to-use-revanced-builder)
-[How to use revanced builder on Android](https://github.com/reisxd/revanced-builder/wiki/How-to-use-revanced-builder-on-Android)
-Clone this wiki locally
-https://github.com/reisxd/revanced-builder.wiki.git
-Thanks to @shrihanDev, now theres an automatic script!
 
 Firstly, you have to install Termux. To do this, you have to install [F-Droid](https://f-droid.org/).
 
